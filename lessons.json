@@ -1,0 +1,345 @@
+{
+  "module": 3,
+  "unit": "3a",
+  "title": "Animals in the Air",
+  "status": "prepared-content-not-app",
+  "days": [
+    {
+      "id": "m3-d01",
+      "pages": [
+        42
+      ],
+      "textbookExercises": [
+        "1"
+      ],
+      "minutes": [
+        30,
+        35
+      ],
+      "vocabulary": [
+        {
+          "en": "hot-air balloon",
+          "ru": "воздушный шар с горячим воздухом",
+          "example": "The hot-air balloon rose into the sky."
+        },
+        {
+          "en": "inventor",
+          "ru": "изобретатель",
+          "example": "Joseph wanted to become an inventor."
+        },
+        {
+          "en": "float upwards",
+          "ru": "подниматься, парить вверх",
+          "example": "The paper began to float upwards."
+        },
+        {
+          "en": "heat",
+          "ru": "тепло; нагревать",
+          "example": "Heat helped the balloon rise."
+        },
+        {
+          "en": "smoke",
+          "ru": "дым",
+          "example": "At first, Joseph thought smoke lifted things."
+        },
+        {
+          "en": "basket",
+          "ru": "корзина",
+          "example": "The animals travelled in a basket."
+        },
+        {
+          "en": "cloth",
+          "ru": "ткань",
+          "example": "They used paper and cloth."
+        },
+        {
+          "en": "straw",
+          "ru": "солома",
+          "example": "They burned straw under the balloon."
+        },
+        {
+          "en": "flight",
+          "ru": "полёт",
+          "example": "The first flight with people was a success."
+        },
+        {
+          "en": "passenger",
+          "ru": "пассажир",
+          "example": "The first passengers were animals."
+        }
+      ],
+      "extraPractice": [
+        {
+          "prompt": "A person who creates a new machine is an … .",
+          "answer": "inventor"
+        },
+        {
+          "prompt": "The animals travelled in a … .",
+          "answer": "basket"
+        },
+        {
+          "prompt": "The balloon was made from paper and … .",
+          "answer": "cloth"
+        },
+        {
+          "prompt": "The brothers burned … under the balloon.",
+          "answer": "straw"
+        },
+        {
+          "prompt": "The people travelling in the balloon were its … .",
+          "answer": "passengers"
+        },
+        {
+          "prompt": "The balloon rose because of the … .",
+          "answer": "heat"
+        }
+      ],
+      "audio": "assets/ex1.mp3"
+    },
+    {
+      "id": "m3-d02",
+      "pages": [
+        43
+      ],
+      "readingPage": 42,
+      "textbookExercises": [
+        "2",
+        "3a"
+      ],
+      "minutes": [
+        25,
+        35
+      ],
+      "vocabulary": [
+        {
+          "en": "come to the conclusion",
+          "ru": "приходить к выводу",
+          "example": "Joseph came to the conclusion that smoke could lift things."
+        },
+        {
+          "en": "capture",
+          "ru": "улавливать, удерживать",
+          "example": "The craft had to capture heat."
+        },
+        {
+          "en": "experiment",
+          "ru": "опыт, эксперимент",
+          "example": "The brothers performed experiments."
+        },
+        {
+          "en": "lift",
+          "ru": "поднимать",
+          "example": "Heat can lift the balloon."
+        },
+        {
+          "en": "safe and sound",
+          "ru": "целый и невредимый",
+          "example": "The animals landed safe and sound."
+        },
+        {
+          "en": "present",
+          "ru": "представлять, показывать",
+          "example": "They presented their balloon in 1783."
+        }
+      ],
+      "extraPractice": [
+        {
+          "prompt": "The animals landed … .",
+          "answer": "safe and sound"
+        },
+        {
+          "prompt": "They performed … to test their ideas.",
+          "answer": "experiments"
+        },
+        {
+          "prompt": "The brothers … their balloon to the public.",
+          "answer": "presented"
+        },
+        {
+          "prompt": "The craft had to … heat.",
+          "answer": "capture"
+        },
+        {
+          "prompt": "Heat can … the balloon.",
+          "answer": "lift"
+        },
+        {
+          "prompt": "Joseph … that smoke could carry things.",
+          "answer": "came to the conclusion"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "en": "Can you believe that the history of the hot-air balloon began with a sheep, a duck and a chicken?",
+      "ru": "Можешь поверить, что история воздушного шара началась с овцы, утки и курицы?"
+    },
+    {
+      "en": "One day in 1777, Joseph Montgolfier was relaxing in front of the fire with his laundry drying nearby. After a while, he noticed that one of his shirts had started to float upwards. The young man was curious about what was happening, so he threw some small pieces of paper into the fireplace to see if the same thing happened to them. When he saw them coming out of the chimney, he came to the conclusion that smoke had the power to lift things up and carry them through the air. Joseph loved science and wanted to become an inventor, so he started trying to think of a craft that would be able to capture smoke and heat and lift people off the ground. Along with his brother, Jacques, he began performing experiments on something that later became the first hot-air balloon.",
+      "ru": "Однажды в 1777 году Жозеф Монгольфье отдыхал перед огнём, а рядом сушилось его бельё. Через некоторое время он заметил, что одна из рубашек начала подниматься вверх. Молодому человеку стало любопытно, что происходит, и он бросил небольшие кусочки бумаги в камин, чтобы посмотреть, случится ли с ними то же самое. Увидев, как они вылетают из дымохода, он пришёл к выводу, что дым способен поднимать предметы и переносить их по воздуху. Жозеф любил науку и хотел стать изобретателем, поэтому начал обдумывать устройство, способное удерживать дым и тепло и поднимать людей над землёй. Вместе с братом Жаком он начал проводить опыты с тем, что позднее стало первым воздушным шаром."
+    },
+    {
+      "en": "The Montgolfier brothers quickly realised that it was heat and not smoke that had the power to lift things. On 19th September 1783, they presented their first hot-air balloon which was made from paper and cloth. They burned some straw underneath it and the heat caused the balloon to float. As this was its first trip, the Montgolfier brothers were too nervous to go up in the balloon themselves. So, instead they put a sheep, a duck and a chicken in the basket that hung below the balloon for the two-mile journey.",
+      "ru": "Братья Монгольфье быстро поняли, что предметы поднимает тепло, а не дым. 19 сентября 1783 года они представили свой первый воздушный шар, сделанный из бумаги и ткани. Они сожгли под ним солому, и тепло заставило шар подняться. Поскольку это был его первый полёт, братья слишком нервничали, чтобы лететь самим. Поэтому они посадили овцу, утку и курицу в корзину, висевшую под шаром, для путешествия длиной в две мили."
+    },
+    {
+      "en": "The new invention was a great success and the animals landed safe and sound. A huge crowd, including some members of the French Royal Family gathered to watch the balloon floating high in the sky. Shortly afterwards, the brothers asked the king for permission to send men up in the balloon. The king agreed, and the first flight with human passengers took place in Paris on 21st November 1783, with great success. The balloon reached a height of around 150 metres as it floated over the Paris rooftops, starting a long tradition of hot-air ballooning.",
+      "ru": "Новое изобретение имело огромный успех, и животные приземлились целыми и невредимыми. Огромная толпа, включая некоторых членов французской королевской семьи, собралась посмотреть на шар, парящий высоко в небе. Вскоре братья попросили у короля разрешения отправить на шаре людей. Король согласился, и 21 ноября 1783 года в Париже с большим успехом состоялся первый полёт с людьми. Шар поднялся примерно на 150 метров и проплыл над парижскими крышами, положив начало долгой традиции полётов на воздушных шарах."
+    }
+  ],
+  "exercises": [
+    {
+      "number": "1",
+      "page": 42,
+      "items": [
+        {
+          "prompt": "What do you know about hot-air balloons?",
+          "explanation": "Свободный ответ: сравни с образцом и отметь критерии. Другие подходящие формулировки тоже верны.",
+          "model": "Hot-air balloons rise because the air inside them is heated. They carry people in a basket."
+        },
+        {
+          "prompt": "Read the title and introduction. What do you expect the text to be about? Read, listen and check.",
+          "explanation": "Свободный ответ: сравни с образцом и отметь критерии. Другие подходящие формулировки тоже верны.",
+          "model": "I expect to read about the first hot-air balloon and its animal passengers. After reading, I learnt that a sheep, a duck and a chicken flew before people did."
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "page": 43,
+      "items": [
+        {
+          "prompt": "Joseph was sleeping when he got the idea for a flying machine.",
+          "accepted": [
+            "False",
+            "2",
+            "2 False"
+          ],
+          "explanation": "Он отдыхал перед огнём, а не спал."
+        },
+        {
+          "prompt": "He loved science more than maths.",
+          "accepted": [
+            "Not stated",
+            "3",
+            "3 Not stated"
+          ],
+          "explanation": "Текст говорит о любви к науке, но не сравнивает её с математикой."
+        },
+        {
+          "prompt": "Joseph worked with his brother to create the hot-air balloon.",
+          "accepted": [
+            "True",
+            "1",
+            "1 True"
+          ],
+          "explanation": "Он проводил опыты вместе с братом Жаком."
+        },
+        {
+          "prompt": "They discovered that heat, not smoke could lift things up.",
+          "accepted": [
+            "True",
+            "1",
+            "1 True"
+          ],
+          "explanation": "Братья поняли, что предметы поднимает тепло."
+        },
+        {
+          "prompt": "The first hot-air balloon was made from paper and straw.",
+          "accepted": [
+            "False",
+            "2",
+            "2 False"
+          ],
+          "explanation": "Оболочка была из бумаги и ткани; солому сжигали под шаром."
+        },
+        {
+          "prompt": "The basket was made of wood.",
+          "accepted": [
+            "Not stated",
+            "3",
+            "3 Not stated"
+          ],
+          "explanation": "Материал корзины в тексте не указан."
+        },
+        {
+          "prompt": "The animals didn’t survive the trip.",
+          "accepted": [
+            "False",
+            "2",
+            "2 False"
+          ],
+          "explanation": "Животные приземлились целыми и невредимыми."
+        },
+        {
+          "prompt": "The first flight with human passengers was successful.",
+          "accepted": [
+            "True",
+            "1",
+            "1 True"
+          ],
+          "explanation": "Первый полёт с людьми прошёл с большим успехом."
+        }
+      ]
+    },
+    {
+      "number": "3a",
+      "page": 43,
+      "items": [
+        {
+          "prompt": "Find the bold word or phrase meaning “decided”.",
+          "accepted": [
+            "came to the conclusion"
+          ],
+          "explanation": "Came to the conclusion — пришёл к выводу."
+        },
+        {
+          "prompt": "Find the bold word or phrase meaning “catch”.",
+          "accepted": [
+            "capture"
+          ],
+          "explanation": "Capture — поймать, удержать."
+        },
+        {
+          "prompt": "Find the bold word or phrase meaning “tests”.",
+          "accepted": [
+            "experiments"
+          ],
+          "explanation": "Experiments — опыты, эксперименты."
+        },
+        {
+          "prompt": "Find the bold word or phrase meaning “raise”.",
+          "accepted": [
+            "lift"
+          ],
+          "explanation": "Lift — поднимать."
+        },
+        {
+          "prompt": "Find the bold word or phrase meaning “not in danger”.",
+          "accepted": [
+            "safe and sound"
+          ],
+          "explanation": "Safe and sound — целый и невредимый."
+        },
+        {
+          "prompt": "Find the bold word or phrase meaning “showed”.",
+          "accepted": [
+            "presented"
+          ],
+          "explanation": "Presented — представили, показали."
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/ex1.mp3",
+      "sha256": "fb481af53766b4365a87049990c5fec21980f8606c340cebe1eded6752c4cc1c"
+    },
+    {
+      "path": "assets/animals-balloon.png",
+      "sha256": "9b17b2c25f513e11ca33638157c7e89a554bae344851936d853121a4219d307d"
+    }
+  ]
+}
